@@ -8,8 +8,8 @@ modifiez pas à la main : il est réécrit au relevé suivant.*
 
 - **Image** : `ghcr.io/sam-tech-lab-oss/debian-12-bookworm-s6`
 - **Version** : `12`
-- **Digest** : `sha256:ff276ee148938b44455c771c8aac9daba59af43f2b70dc70894a02791aaeab0d`
-- **Built / Construite le** : 2026-11-01T09:32:58Z
+- **Digest** : `sha256:7eb1a0538d641a0afffe2e4f29a9abbe9cf8c87a170a7f969aa119420ba5c584`
+- **Built / Construite le** : 2026-12-01T19:45:00Z
 - **Architecture surveyed / Architecture relevée** : `linux/amd64`
 - **Packages / Paquets** : 135
 
@@ -22,8 +22,8 @@ paquets ; seuls les binaires diffèrent.*
 | Package / Paquet | Version |
 | --- | --- |
 | adduser | `3.134` |
-| apt | `2.6.1` |
-| apt-utils | `2.6.1` |
+| apt | `2.6.2` |
+| apt-utils | `2.6.2` |
 | base-files | `12.4+deb12u15` |
 | base-passwd | `3.6.1` |
 | bash | `5.2.15-2+b13` |
@@ -59,7 +59,7 @@ paquets ; seuls les binaires diffèrent.*
 | init-system-helpers | `1.65.2+deb12u1` |
 | jq | `1.6-2.1+deb12u3` |
 | libacl1 | `2.3.1-3` |
-| libapt-pkg6.0 | `2.6.1` |
+| libapt-pkg6.0 | `2.6.2` |
 | libassuan0 | `2.5.5-5` |
 | libattr1 | `1:2.5.1-4` |
 | libaudit-common | `1:3.0.9-1` |
@@ -105,10 +105,10 @@ paquets ; seuls les binaires diffèrent.*
 | libnpth0 | `1.6-3` |
 | libonig5 | `6.9.8-1` |
 | libp11-kit0 | `0.24.1-2` |
-| libpam-modules | `1.5.2-6+deb12u2` |
-| libpam-modules-bin | `1.5.2-6+deb12u2` |
-| libpam-runtime | `1.5.2-6+deb12u2` |
-| libpam0g | `1.5.2-6+deb12u2` |
+| libpam-modules | `1.5.2-6+deb12u3` |
+| libpam-modules-bin | `1.5.2-6+deb12u3` |
+| libpam-runtime | `1.5.2-6+deb12u3` |
+| libpam0g | `1.5.2-6+deb12u3` |
 | libpcre2-8-0 | `10.42-1+deb12u2` |
 | libpsl5 | `0.21.2-1` |
 | libreadline8 | `8.2-1.3` |
@@ -133,7 +133,7 @@ paquets ; seuls les binaires diffèrent.*
 | libunistring2 | `1.0-2` |
 | libuuid1 | `2.38.1-5+deb12u3` |
 | libxxhash0 | `0.8.1-1` |
-| libzstd1 | `1.5.4+dfsg2-5` |
+| libzstd1 | `1.5.4+dfsg2-5+deb12u1` |
 | locales | `2.36-9+deb12u14` |
 | login | `1:4.13+dfsg1-1+deb12u2` |
 | logsave | `1.47.0-2+b2` |
@@ -155,4 +155,4 @@ paquets ; seuls les binaires diffèrent.*
 | usr-is-merged | `37~deb12u1` |
 | util-linux | `2.38.1-5+deb12u3` |
 | util-linux-extra | `2.38.1-5+deb12u3` |
-| zlib1g | `1:1.2.13.dfsg-1` |
+| zlib1g | `1:1.2.13.dfsg-1+deb12u1` |
